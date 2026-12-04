@@ -105,6 +105,7 @@ export const projects: Project[] = [
       { label: "SoundCloud", href: "https://soundcloud.com/grace-131551047" },
       { label: "WHPK", href: "https://whpk.org" },
     ],
+    href: "/music",
   },
   {
     id: "photos",

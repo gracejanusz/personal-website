@@ -10,6 +10,16 @@ type PressItem = {
 
 const press: PressItem[] = [
   {
+    source: "Chicago Inno — Chicago Business Journal",
+    title: "Inno Under 25 2026",
+    href: "https://www.bizjournals.com/chicago/news/2026/11/20/inno-under-25-2026.html",
+  },
+  {
+    source: "Polsky Center for Entrepreneurship and Innovation",
+    title: "HandsIn Brings Real-Time Feedback to Learning American Sign Language",
+    href: "https://polsky.uchicago.edu/2026/12/01/handsin-brings-real-time-feedback-to-learning-american-sign-language/",
+  },
+  {
     source: "Instagram",
     title: "KTP Spotlight!",
     href: "https://www.instagram.com/p/DGC1LQ0uFrD/",

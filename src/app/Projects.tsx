@@ -47,10 +47,18 @@ type TimelineProject = {
 
 const timeline: TimelineProject[] = [
   {
+    date: "Dec 2026",
+    title: "wheresthedj?",
+    description:
+      "An autonomous DJ set where the computer takes over the booth. I wrote an algorithm that turns photographs into Ruby code for Sonic Pi, a live-coding music environment, translating how an image feels into how it sounds. I only chose the images and recorded the set, performed at 10:30 am on a gloomy Wednesday morning to an audience of two.",
+    tags: ["Sonic Pi", "Ruby", "Algorithmic Music", "Live Coding"],
+    href: "/music",
+  },
+  {
     date: "Nov 2026",
     title: "Strands",
     description:
-      "An interactive generative piece: wavy lines with colored bands between them. Drag a line sideways to open the gaps and reveal the photos hidden behind, then click a photo to dive deeper into another. Press S for a new pattern, and turn on the music for chimes as you play.",
+      "A piece about what sits underneath a clean surface. The soft, woven bands are the finished look, the version of a screen you're meant to see. Pull the strands apart and you find what made it: corrupted files, stretched screenshots, raw bytes, terminal windows from late nights building other projects. Each image opens into another, and the path eventually loops back to where it started, because the mess and the polish are made of the same threads. Drag a line to open the gaps, click a photo to go deeper, press S for a new pattern, and turn on the music to hear chimes as you play.",
     tags: ["Generative", "Canvas", "Interactive", "Web Audio"],
     href: "/strands",
   },
