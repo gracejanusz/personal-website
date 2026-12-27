@@ -48,6 +48,14 @@ type TimelineProject = {
 const timeline: TimelineProject[] = [
   {
     date: "Dec 2026",
+    title: "dazy 44",
+    description:
+      "A pocket drum machine that runs in the browser, with a pixel greyhound that gallops one frame per step. Program beats on a 16-pad grid, finger-drum and record live, switch between eight kits that reshape every sound, chain loops into a song, and save it as a WAV.",
+    tags: ["Web Audio", "Sequencer", "Canvas", "Interactive"],
+    href: "/pocket-player",
+  },
+  {
+    date: "Dec 2026",
     title: "wheresthedj?",
     description:
       "An autonomous DJ set where the computer takes over the booth. I wrote an algorithm that turns photographs into Ruby code for Sonic Pi, a live-coding music environment, translating how an image feels into how it sounds. I only chose the images and recorded the set, performed at 10:30 am on a gloomy Wednesday morning to an audience of two.",
