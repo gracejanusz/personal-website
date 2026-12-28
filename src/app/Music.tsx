@@ -21,14 +21,6 @@ function NoiseOverlay() {
   );
 }
 
-function SectionLabel({ children }: { children: React.ReactNode }) {
-  return (
-    <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-black/40 mb-4">
-      {children}
-    </p>
-  );
-}
-
 function OutLink({ href, children }: { href: string; children: React.ReactNode }) {
   return (
     <a
@@ -81,7 +73,6 @@ export default function Music() {
       <main className="px-4 md:px-8 py-10 md:py-14 max-w-3xl mx-auto w-full flex flex-col gap-16 md:gap-20">
         {/* wheresthedj? */}
         <section>
-          <SectionLabel>Recent piece</SectionLabel>
           <h2
             className="leading-none text-black mb-6"
             style={{ ...serif, fontSize: "clamp(2.25rem, 6vw, 3.75rem)" }}
@@ -177,7 +168,6 @@ export default function Music() {
 
         {/* sleepingboys */}
         <section className="border-t border-black/10 pt-12 md:pt-16">
-          <SectionLabel>Radio &amp; releases</SectionLabel>
           <h2
             className="leading-none text-black mb-8"
             style={{ ...serif, fontSize: "clamp(2.25rem, 6vw, 3.75rem)" }}
@@ -223,6 +213,31 @@ export default function Music() {
               </p>
             </div>
           </div>
+        </section>
+        {/* dazy 44 */}
+        <section className="border-t border-black/10 pt-12 md:pt-16">
+          <h2
+            className="leading-none text-black mb-8"
+            style={{ ...serif, fontSize: "clamp(2.25rem, 6vw, 3.75rem)" }}
+          >
+            dazy 44
+          </h2>
+
+          <iframe
+            src="/pocket-player/index.html"
+            title="dazy 44 pocket player"
+            allow="autoplay"
+            loading="lazy"
+            className="block w-full h-[770px] border border-black/15 bg-[#08090c]"
+          />
+
+          <Link
+            to="/pocket-player"
+            className="mt-8 inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.3em] text-black/45 hover:text-black transition-colors"
+          >
+            Open full screen
+            <ArrowUpRight className="size-3.5" strokeWidth={1.5} />
+          </Link>
         </section>
       </main>
 
